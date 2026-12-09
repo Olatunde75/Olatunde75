@@ -1,4 +1,4 @@
-Olatunde LawaL
+Tunde LawaL
 
 ### Identity and Access Management Specialist
 **Identity Governance | Access Management | Enterprise Directory Services**
