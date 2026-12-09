@@ -48,7 +48,7 @@ Active Directory · Microsoft Entra ID · RBAC · MFA · PAM
 ## Professional Experience
 
 **IAM Analyst — Halisans Technologies, Qatar**  
-Dec. 2026 – Present
+Sept. 2026 – Present
 
 -Standardized Joiner-Mover-Leaver (JML) provisioning and deprovisioning workflows in Active Directory and Microsoft Entra ID with documented approval checkpoints, eliminating orphaned accounts and maintaining audit-ready lifecycle records.
 -Audited legacy security groups and designed a Role-Based Access Control (RBAC) matrix aligned to job functions, replacing ad-hoc user permissions with standardized group policies to enforce least privilege.
@@ -57,7 +57,6 @@ Dec. 2026 – Present
 - Executed an administrative account hardening initiative by separating privileged credentials from standard daily-use accounts, implementing tiered Active Directory permissions, and establishing a centralized privileged account register.
 -Built and documented a structured access request and approval workflow requiring manager and data-owner sign-off prior to provisioning, ensuring clear segregation of duties and complete audit trails.
 
-** GRC Analyst
 
 ## Professional Focus
 
